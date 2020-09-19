@@ -7,9 +7,7 @@
 
 import UIKit
 import CloudKit
-#if canImport(DJWCKConfig)
 import DJWCKConfig
-#endif
 
 public class CKChecker:NSObject{
 
@@ -17,17 +15,17 @@ public class CKChecker:NSObject{
 //
 //    }
     //let privateDatabase = CKContainer.default().privateCloudDatabase
-    #if canImport(DJWCKConfig)
-    #else
-    /// Temporary vars for stoping the compile errors
-    public class CKConst{
-        public static var containerID:String = "iCloud.com.dejaworks.com.ProjectUndefined"
-        
-        public class RecordType{
-            public static var globalNotification = "GlobalNotification"
-        }
-    }
-    #endif
+//    #if canImport(DJWCKConfig)
+//    #else
+//    /// Temporary vars for stoping the compile errors
+//    public class CKConst{
+//        public static var containerID:String = "iCloud.com.dejaworks.com.ProjectUndefined"
+//        
+//        public class RecordType{
+//            public static var globalNotification = "GlobalNotification"
+//        }
+//    }
+//    #endif
     
     public override init() {
         super.init()

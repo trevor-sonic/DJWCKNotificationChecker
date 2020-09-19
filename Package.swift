@@ -11,13 +11,12 @@ let package = Package(
         .tvOS(.v10)
     ],
     products: [
-        // Products define the executables and libraries produced by a package, and make them visible to other packages.
         .library(
             name: "DJWCKNotificationChecker",
             targets: ["DJWCKNotificationChecker"]),
     ],
     dependencies: [
-        //.package(path: "../../DJWLibrary/DJWCKConfig/"),
+        .package(url: "https://gitlab.com/trevorsonic/DJWCKConfig.git", from: "1.0.0"),
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
@@ -25,7 +24,7 @@ let package = Package(
         .target(
             name: "DJWCKNotificationChecker",
             dependencies: [
-              //  "DJWCKConfig"
+                "DJWCKConfig"
         ]),
         .testTarget(
             name: "DJWCKNotificationCheckerTests",
