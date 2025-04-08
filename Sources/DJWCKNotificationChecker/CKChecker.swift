@@ -67,7 +67,8 @@ public class CKChecker:NSObject{
         
     }
     public func resetBadgeCounter() {
-        let badgeResetOperation = CKModifyBadgeOperation(badgeValue: 0)
+        /* Trevor 2025 check
+        let badgeResetOperation = CKModifyBadgeOperation()//(badgeValue: 0)
         badgeResetOperation.modifyBadgeCompletionBlock = { (error) -> Void in
             if error != nil {
                 print("📮 Error resetting badge: \(error)")
@@ -81,6 +82,7 @@ public class CKChecker:NSObject{
             }
         }
         theContainer.add(badgeResetOperation)
+         */
     }
 }
 
