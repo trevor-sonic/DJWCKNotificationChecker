@@ -16,7 +16,7 @@ let package = Package(
             targets: ["DJWCKNotificationChecker"]),
     ],
     dependencies: [
-        .package(url: "https://gitlab.com/trevorsonic/DJWCKConfig.git", from: "1.0.0"),
+        .package(url: "https://github.com/trevor-sonic/DJWCKConfig.git", from: "1.0.0"),
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
